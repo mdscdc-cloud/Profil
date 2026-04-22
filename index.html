@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Absen</title>
+</head>
+
+<body>
+    <iframe id="base-js"
+        src="https://docs.google.com/forms/d/e/1FAIpQLSefmY6B_CZN22MddhCzzsXaB37QcAolSV5Isk4J5LK3MR3LYw/viewform?embedded=true"
+        width="640" height="465" frameborder="0" marginheight="0" marginwidth="0">Memuat…</iframe>
+
+    <script type="text/javascript">
+        var load = 0;
+        
+        document.getElementById("base-js").onload = function () {
+			/*execute on every reload on iframe*/
+            load++;
+            if (load > 1) {
+                /*second reload is a submit*/
+                document.location = "https://script.google.com/macros/s/AKfycbx_FWEJ2OqDXT0pv2MQy1XOW3T9cQek9W4PkTOfK1P6Nx7jGsNSBSdBOTUQ8D5n8-8QsA/exec";
+
+            }
+        }
+    </script>
+</body>
+
+</html>
